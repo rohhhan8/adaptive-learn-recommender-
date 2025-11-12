@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+beanie
+passlib[bcrypt]
+python-jose[cryptography]
+python-dotenv
+Authlib
